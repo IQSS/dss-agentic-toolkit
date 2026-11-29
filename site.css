@@ -182,7 +182,10 @@ body.quarto-dark .glightbox-container .gslide-image img { background: #14181e; }
 
 /* Prompts have copy controls; notes and example outputs use a neutral reading panel. */
 .prompt { margin-block: 1.25rem; padding: 1rem; border: 1px solid var(--bs-border-color); border-radius: .45rem; }
+body.quarto-light .prompt { border-color: #a19889; }
 .prompt blockquote { margin: 0 0 .75rem; }
+body.quarto-light .prompt blockquote { color: #655f57; }
+body.quarto-dark .prompt blockquote { color: #98958f; }
 .guide-note, .example-output { margin-block: 1.25rem; padding: .85rem 1rem; background: rgba(0, 0, 0, .035); border-radius: .35rem; }
 body.quarto-dark .guide-note, body.quarto-dark .example-output { background: rgba(255, 255, 255, .07); }
 .guide-note > :first-child, .example-output > :first-child { margin-top: 0; }
