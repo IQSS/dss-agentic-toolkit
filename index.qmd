@@ -44,7 +44,7 @@ resources:
         <rect class="note" x="834" y="92" width="336" height="281"/>
         <rect class="note-edge" x="834" y="92" width="336" height="281"/>
         <circle cx="1002" cy="100" r="6" fill="var(--g-red)"/><circle cx="1000.5" cy="98.5" r="2" fill="var(--g-red-lt)"/>
-        <g id="note-title" style="display:none" font-family="Questrial, Montserrat, sans-serif" font-size="40" text-anchor="middle" fill="var(--g-note-ink)">
+        <g id="note-title" style="display:none" font-family="Source Sans 3, sans-serif" font-size="40" text-anchor="middle" fill="var(--g-note-ink)">
           <text x="1002" y="218" font-size="30">Extend Your</text><text x="1002" y="262" font-size="30">Agent's Toolkit</text>
         </g>
         <foreignObject id="board-fo" x="850" y="115" width="304" height="256">
