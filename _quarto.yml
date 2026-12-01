@@ -57,12 +57,12 @@ website:
         contents:
           - chapters/choose-tools.qmd
           - chapters/tool-access.qmd
-      - section: "Part II — Install Tools And Manage Project Files"
+      - section: "Part II — Install tools and manage project files"
         contents:
           - chapters/adding-tools.qmd
           - chapters/version-control.qmd
           - chapters/finding-files.qmd
-      - section: "Part III — Run And Reproduce Research"
+      - section: "Part III — Run and reproduce research"
         contents:
           - chapters/environments.qmd
           - chapters/project-commands.qmd
@@ -70,17 +70,17 @@ website:
           - chapters/job-queues.qmd
           - chapters/containers.qmd
           - chapters/research-documents.qmd
-      - section: "Part IV — Connect To Data And Services"
+      - section: "Part IV — Connect to data and services"
         contents:
           - chapters/credentials.qmd
           - chapters/service-connections.qmd
           - chapters/browser-work.qmd
-      - section: "Part V — Run And Coordinate Agents"
+      - section: "Part V — Run and coordinate agents"
         contents:
           - chapters/parallel-work.qmd
           - chapters/headless-agents.qmd
           - chapters/local-models.qmd
-      - section: "Part VI — Work From The Terminal"
+      - section: "Part VI — Work from the terminal"
         contents:
           - chapters/terminal-agents.qmd
       - section: "Reference"
@@ -138,6 +138,7 @@ anchor-map:
   "headless-agents": /chapters/headless-agents.qmd
   "job-queues": /chapters/job-queues.qmd
   "local-models": /chapters/local-models.qmd
+  "open-the-project-in-a-terminal": /chapters/terminal-agents.qmd#open-the-project-in-a-terminal
   "parallel-work": /chapters/parallel-work.qmd
   "pipeline-dependencies": /chapters/pipeline-dependencies.qmd
   "project-commands": /chapters/project-commands.qmd
@@ -185,7 +186,6 @@ anchor-map:
   "service-connections": /chapters/service-connections.qmd
   "shared-settings": /chapters/shared-settings.qmd
   "smoke-tests": /chapters/project-commands.qmd#smoke-tests
-  "start-a-conversation-with-the-agent": /chapters/terminal-agents.qmd#start-a-conversation-with-the-agent
   "supply-a-credential-to-a-command": /chapters/credentials.qmd#supply-a-credential-to-a-command
   "terminal-agents": /chapters/terminal-agents.qmd
   "terminal-history": /chapters/terminal-history.qmd

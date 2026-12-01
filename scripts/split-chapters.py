@@ -81,7 +81,6 @@ HEADING_ATTRIBUTES = re.compile(r"\s+\{(?P<attributes>[^{}]*)\}\s*$")
 NUMBERED = re.compile(r"^(?P<num>\d+)\.\s+(?P<rest>.+)$")
 APPENDIX = re.compile(r"^Appendix\s+(?P<letter>[A-Z])\.\s+(?P<rest>.+)$")
 PART_MARKER = re.compile(r"^<!--\s*=+\s*(?P<title>.+?)\s*=+\s*-->\s*$")
-ROMAN = re.compile(r"^[IVXLC]+$")
 
 
 def slugify(text: str) -> str:
@@ -94,7 +93,10 @@ def slugify(text: str) -> str:
 
 def title_case_part(text: str) -> str:
     """`PART I — ORIENTATION` -> `Part I — Orientation`. Roman numerals keep their case."""
-    return " ".join(w if ROMAN.match(w) else w.capitalize() for w in text.split())
+    match = re.fullmatch(r"PART ([IVXLC]+) — (.+)", text, re.I)
+    if match:
+        return f"Part {match[1].upper()} — {match[2].capitalize()}"
+    return text.capitalize()
 
 
 def frontmatter_end(lines: list[str]) -> int:

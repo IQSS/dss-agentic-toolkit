@@ -16,7 +16,7 @@ Have the agent check for `pueue` on the computer that will run the work, install
 
 Each fit needs specified inputs and settings, the intended software versions, and its own output files. Have the agent check that it can run independently, without relying on objects left in an earlier analysis session. [Chapter 7: Give research tasks reliable commands: just](#project-commands) explains how to prepare tasks this way.
 
-For the 100-fit example, ask the agent to submit one representative fit through the queue as a [smoke test](#smoke-tests): a small run through the actual workflow before the full batch. It should inspect the saved result and measure memory and processor use, then set the *concurrency limit*, the maximum number of jobs running at once. The limit should leave the computer usable for other work.[^tk-queue-resources]
+For the 100-fit example, ask the agent to submit one representative fit through the queue as a [smoke test](#smoke-tests): a small run through the actual workflow before the full batch.[^tk-queue-r] It should inspect the saved result and measure memory and processor use, then set the *concurrency limit*, the maximum number of jobs running at once. The limit should leave the computer usable for other work.[^tk-queue-resources]
 
 Before starting the job batch, the agent should also confirm that queued jobs use the recorded software versions, can read the approved inputs, and can write to the intended output folders. These checks must use the queue service's actual access.[^tk-queue-setup-checks]
 
@@ -67,7 +67,7 @@ pueue status --json | jq -e '.tasks["42"].status.Done.result == "Success"'
 
 On a Mac, the agent can use `caffeinate -i pueue wait 42` to prevent idle sleep until job 42 finishes. For a batch, it lists all the job identifiers after `wait` so the Mac stays awake until the last fit finishes.
 
-`pueue wait` reports that waiting has ended; its own exit status does not establish whether the fit succeeded. The agent must inspect the recorded result and the saved analysis output. This structure of the status report was checked with `pueue` 4.0.4; the agent should check it against the installed version.[^tk-queue-r]
+`pueue wait` reports that waiting has ended; its own exit status does not establish whether the fit succeeded. The agent must inspect the recorded result and the saved analysis output. To check the queue yourself, run `pueue status` to see which jobs are waiting, running, or finished.
 
 </details>
 
