@@ -14,7 +14,7 @@ Configuration files supply a program's settings or instructions. Many have names
 |-------------------------------------------|---------------------------------------------------------|
 | [Global user instructions](https://iqss.github.io/dss-agentic-research/chapters/shared-conventions.html#shared-instructions) for [`Claude Code`](https://code.claude.com/docs/en/memory) | [`~/.claude/CLAUDE.md`](https://iqss.github.io/dss-agentic-research/chapters/shared-conventions.html#shared-instructions) |
 | Shell configuration for [`zsh`](https://www.zsh.org/) | `~/.zshrc` |
-| Terminal panes and shortcuts for [`Zellij`](https://zellij.dev/documentation/configuration) | `~/.config/zellij/config.kdl` |
+| Shortcuts and pane layout for [`Zellij`](https://zellij.dev/documentation/configuration) | `~/.config/zellij/config.kdl` for shortcuts and settings, plus the saved layout file for the pane arrangement |
 
 In macOS and Linux shell paths, `~` means your home folder. These are example locations: ask the agent to identify the files your tools actually use and preserve any existing settings-management arrangement. [Appendix A: Tools for customizing your terminal](#working-environment) explains the terminal tools.
 

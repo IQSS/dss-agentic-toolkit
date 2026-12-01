@@ -15,7 +15,7 @@ resources:
 ```{=html}
 <link rel="stylesheet" href="garage.css">
 <div class="garage-scene">
-<svg id="scene" viewBox="0 0 1200 712" role="img" aria-label="The tool chain as a garage" aria-describedby="scene-desc">
+<svg id="scene" viewBox="0 0 1200 712" role="img" aria-label="Toolkit chapter guide: each tool represents a chapter." aria-describedby="scene-desc">
       <desc id="scene-desc">A garage workshop seen from the front: a pegboard of hand tools and a power drill over a long workbench, shelves and a window to the left, a clock, a clipboard and a corkboard to the right, a drawer unit and a padlocked cabinet under the bench, and a robot in a hat and trench coat standing beside it. Each tool is a section of the guide; selecting one pins that section's summary to the corkboard, and the robot points at it.</desc>
       <defs>
         <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">

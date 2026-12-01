@@ -195,7 +195,10 @@ body.quarto-dark .guide-note, body.quarto-dark .example-output { background: rgb
 .copy-status { margin-inline-start: .6rem; font-size: .85rem; }
 /* Wide result tables scroll within the reading column on narrow screens. */
 main { min-width: 0; }
-main table { display: block; max-width: 100%; overflow-x: auto; }
+main table:not(:where(.full-width-table table)) { display: block; max-width: 100%; overflow-x: auto; }
+/* Scroll the wrapper so the table's cells can fill the reading column. */
+main .full-width-table { overflow-x: auto; }
+main .full-width-table table { display: table; width: 100%; }
 .research-use { display: grid; grid-template-columns: 70px 1fr; gap: 1rem; align-items: start; margin-block: 1.25rem; }
 .research-use > p { margin: 0; }
 .research-use .use-icon { width: 64px; height: auto; border: 0 !important; box-shadow: none !important; }

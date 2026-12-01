@@ -55,7 +55,7 @@ The agent should test the paths the work will actually use with harmless substit
 
 Have the agent record which settings it changed, where they are stored, and the test results in the [project context files](https://iqss.github.io/dss-agentic-research/chapters/project-context.html#project-records). If a required restriction fails, have the agent diagnose and fix the problem, then confirm that the check passes before using protected inputs. These checks can expose configuration mistakes; they do not establish protection against every possible action.
 
-The optional example below is intended to protect `data/raw` from changes and exclude `data/restricted`. Have the agent adapt it to the actual project, merge it with existing settings, and perform the relevant checks above. JSON is a text format that stores settings under named fields; you do not need to edit it yourself.
+The example below blocks access to `data/restricted/` and prevents changes to original data in `data/raw/` and to project skills, hooks, and settings in `.claude/`. To save a new original in `data/raw/` or change a project setting, authorize the specific change and retest access with harmless files. Test through the queue as well to see which files a job can read or change. Have the agent adapt it to the actual project, merge it with existing settings, and perform the relevant checks above. JSON is a text format that stores settings under named fields; you do not need to edit it yourself.
 
 [Download the settings example](resources/project-settings-example.json){.download-button download="project-settings-example.json"}
 

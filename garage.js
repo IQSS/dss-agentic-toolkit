@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", function () {
     { n: "D", group: "REFERENCE", slug: "troubleshooting", title: "Troubleshooting", tool: "the level and square",
       body: "Find help with stalled R jobs, problems with cloud storage, and PDF errors. Have the agent diagnose the cause, preserve affected files, and verify the repair." },
   ];
-  const chapterLabel = n => n === "0" ? "Start" : /^[A-Z]$/.test(n) ? "Appendix " + n : "§" + n;
+  const chapterLabel = n => n === "0" ? "Start" : /^[A-Z]$/.test(n) ? "Appendix " + n : n;
   const byN = n => CH.find(c => c.n === n);
   // Reading order is independent of the SVG painting order.
   const sequence = [...CH].sort((a, b) => a.n.localeCompare(b.n, "en", { numeric: true }));
