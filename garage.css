@@ -346,3 +346,19 @@ body.quarto-dark { --g-sequence: #8bd6ef; --g-sequence-halo: #438aab; --g-sequen
 .landing-contents { max-width: 900px; margin: 32px auto; padding: 0 24px; }
 .landing-contents h2 { font-size: 1.25rem; margin-top: 1.75rem; }
 .landing-contents li { margin: 0.5rem 0; }
+
+/* Reading surfaces in the illustrated overview share the guide’s light palette. */
+body.quarto-light .garage-page :is(.garage-legend, .companion-links, .creator-credit) {
+  color: var(--dss-light-overview-credit);
+}
+body.quarto-light :is(#board #readout, #readout) {
+  :is(h1, h2) { color: var(--dss-light-card-heading); }
+  :is(p, p.how b) { color: var(--dss-light-card-body); }
+  .eyebrow { color: var(--dss-light-card-part); }
+  .n { color: var(--dss-light-card-number); }
+  .sequence-preview { color: var(--dss-light-card-preview); }
+  .go { color: var(--dss-light-card-open); }
+  .go:hover { color: var(--dss-light-card-open-hover); }
+  .overview-back { color: var(--dss-light-card-back); }
+  .overview-back:hover { color: var(--dss-light-card-back-hover); }
+}
