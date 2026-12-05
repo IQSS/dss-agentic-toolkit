@@ -137,16 +137,16 @@ body.quarto-dark main table th code {
 }
 main table > tbody > tr:nth-child(odd) > * {
   background-color: var(--guide-table-band);
-  --dss-table-text: var(--dss-light-table-shaded);
+  --dss-table-text: var(--dss-light-table-shaded, var(--dss-dark-table-shaded));
 }
 /* Grouped lookup tables shade the section labels rather than alternate rows. */
 main .toolkit-lookup table > tbody > tr > * {
   background-color: transparent;
-  --dss-table-text: var(--dss-light-table-plain);
+  --dss-table-text: var(--dss-light-table-plain, var(--dss-dark-table-plain));
 }
 main .toolkit-lookup table > tbody > tr:has(td:first-child strong) > * {
   background-color: var(--guide-table-band);
-  --dss-table-text: var(--dss-light-table-shaded);
+  --dss-table-text: var(--dss-light-table-shaded, var(--dss-dark-table-shaded));
 }
 
 /* ---- the chapter agent ----
