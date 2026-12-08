@@ -10,7 +10,7 @@ Suppose you keep the papers for a review of exercise and sleep in [`Zotero`](htt
 
 An MCP *server* is a program that makes particular operations available to the agent application. It can run on your computer or elsewhere; the name does not mean you need a separate physical computer. For `Zotero`, a suitable server might offer searches and retrieval of reference details or attachments. The available operations depend on that server and its configuration.[^tk-connection-mcp]
 
-A *connector* links an agent to supported operations in another application or service. Some connectors use MCP; others use a different method. The agent may also be able to use an existing command-line tool, a program it operates through commands. An *application programming interface* (API) provides another way for programs to request operations directly.
+A *connector* links an agent to supported operations in another application or service. In Claude, a [connector](https://code.claude.com/docs/en/glossary#connector) uses the Model Context Protocol (MCP) and is added to your account by you or your organization. The agent may also be able to use an existing command-line tool, a program it operates through commands. An *application programming interface* (API) provides another way for programs to request operations directly.
 
 | What the task needs | A suitable route |
 |---|---|

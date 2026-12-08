@@ -12,9 +12,9 @@ This appendix helps identify the next step when a tool fails or behaves unexpect
 | [Restored environment differs](#restore-and-check-it) | Actual software versions against recorded versions |
 | [Unexpected pipeline reruns](#check-what-reruns) | The saved dependencies and which input or code files changed |
 | [Account access fails](#supply-a-credential-to-a-command) | Whether the actual command uses the intended account, without printing secrets |
-| [Connected records missing](#connect-the-literature-task) | Whether the connection can retrieve a known record and its attachment |
+| [Connected records missing](#configure-and-check-the-service-connection) | Whether the connection can retrieve a known record and its attachment |
 | [Wrong browser session](#choose-the-browser-account) | The browser profile and signed-in account |
-| [Headless agent fails](#control-what-each-run-receives) | The account, tools, inputs, and permissions supplied when that run starts |
+| [Run in non-interactive mode fails](#control-what-each-run-receives) | The account, tools, inputs, and permissions supplied when that run starts |
 | [Local LLM fails](#choose-hardware-and-a-runtime) | Memory use, input length, and the original response or error |
 | [Agent-launched `R` stalls on macOS](#r-on-macos) | Whether the process is making progress and how it was launched |
 | [Cloud-synchronized files stall](#cloud-sync-storage) | Synchronization activity and the locations of files being rewritten |
