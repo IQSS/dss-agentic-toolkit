@@ -55,7 +55,11 @@ The agent should test the paths the work will actually use with harmless substit
 
 Have the agent record which settings it changed, where they are stored, and the test results in the [project context files](https://iqss.github.io/dss-agentic-research/chapters/project-context.html#project-records). If a required restriction fails, have the agent diagnose and fix the problem, then confirm that the check passes before using protected inputs. These checks can expose configuration mistakes; they do not establish protection against every possible action.
 
-The example below blocks access to `data/restricted/` and prevents changes to original data in `data/raw/` and to project skills, hooks, and settings in `.claude/`. To save a new original in `data/raw/` or change a project setting, authorize the specific change and retest access with harmless files. Test through the queue as well to see which files a job can read or change. Have the agent adapt it to the actual project, merge it with existing settings, and perform the relevant checks above. JSON is a text format that stores settings under named fields; you do not need to edit it yourself.
+The example below blocks access to `data/restricted/` and prevents changes to original data in `data/raw/` and to project skills, hooks, and settings in `.claude/`. For a new original, have the agent prepare the file in a writable folder. Inspect it and move it into `data/raw/` yourself. If the agent needs temporary write access, ask it to identify the file-tool and sandbox rules that block the change. Adjust those rules yourself, restore them after the agreed work, and have the agent confirm that it can no longer change a harmless test file through either route.
+
+Have the agent adapt the example to your project and merge it with the existing settings. For jobs that run through a queue, check the queue service’s access separately as described in [Chapter 9: Keep unattended jobs moving: pueue](#job-queues). JSON is a text format that stores settings under named fields; you do not need to edit it yourself.
+
+On Linux or Windows with WSL2, have the agent check for `bubblewrap` and `socat` in the Linux environment where Claude Code runs. If either is missing, install it and restart Claude Code before applying the settings. The example requires the sandbox’s startup dependency check to pass.
 
 [Download the settings example](resources/project-settings-example.json){.download-button download="project-settings-example.json"}
 
@@ -93,7 +97,9 @@ File-tool paths beginning with `/` are project-relative here; sandbox paths begi
 }
 ```
 
-The sandbox must start successfully, and the example disables unsandboxed retries. Existing excluded commands or broader settings still require inspection. This file does not configure a separately running queue, browser account, or remote service, and it is not a complete restriction on every file on the computer. The keys follow the linked documentation; the agent must test the required behavior in the intended environment.
+The empty `allowedDomains` list preapproves no websites for sandboxed commands. In an interactive session with manual approvals, a new host prompts for permission unless another setting already allows or blocks it. An ordinary `git push` also prompts for approval. Commands beginning with `git push --force`, `git reset --hard`, or `git clean` are blocked without a prompt because they can overwrite shared history, discard changes, or remove untracked files. The rules also block `rm -rf`, which can delete entire folders, and `sudo`, which can run commands with elevated privileges.
+
+The example disables unsandboxed retries. Have the agent check each setting against [Anthropic’s Claude Code settings reference](https://code.claude.com/docs/en/settings-reference), inspect any existing exceptions, and test the required behavior in your project.
 
 </details>
 
