@@ -131,7 +131,7 @@ anchor-map:
   "choose-the-browser-account": /chapters/browser-work.qmd#choose-the-browser-account
   "choose-tools": /chapters/choose-tools.qmd
   "cloud-sync-storage": /chapters/troubleshooting.qmd#cloud-sync-storage
-  "connect-the-literature-task": /chapters/service-connections.qmd#connect-the-literature-task
+  "configure-and-check-the-service-connection": /chapters/service-connections.qmd#configure-and-check-the-service-connection
   "containers": /chapters/containers.qmd
   "control-what-each-run-receives": /chapters/headless-agents.qmd#control-what-each-run-receives
   "credentials": /chapters/credentials.qmd

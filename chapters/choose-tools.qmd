@@ -63,4 +63,4 @@ The setup examples cover macOS and Linux. On Windows, the examples assume the to
 
 [^tk-overview-agent]: An agent combines a large language model (LLM), which processes supplied information and generates responses or tool requests, with tools and software that runs them and returns their results.
 
-[^tk-toolchain]: See [Chapter 8: Apply your conventions across projects](https://iqss.github.io/dss-agentic-research/chapters/shared-conventions.html#specialist-conventions) in *Doing Research with AI Agents* for guidance on organizing these files and telling the agent when to read them.
+[^tk-toolchain]: See [Chapter 8: Apply your conventions across projects](https://iqss.github.io/dss-agentic-research/chapters/shared-conventions.html#specialist-conventions) in *Doing Research with AI Agents* for guidance on organizing your global user instructions and telling the agent when to consult them.

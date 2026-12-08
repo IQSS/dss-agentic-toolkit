@@ -26,7 +26,7 @@ After setup, ask the agent to confirm that it can use the tool for the project a
 
 ## Keep a record of installed tools
 
-A [`Brewfile`](https://docs.brew.sh/Brew-Bundle-and-Brewfile) lists software to install with `Homebrew`, helping the agent set up the same tools on another computer. `TOOLCHAIN.md`[^tk-install-toolchain] records what each tool does and when the agent should use it. Ask the agent to maintain both as tools are added, removed, or changed.
+A [`Brewfile`](https://docs.brew.sh/Brew-Bundle-and-Brewfile) lists software to install with `Homebrew`, helping the agent set up the same tools on another computer. `TOOLCHAIN.md`[^tk-install-toolchain] is the part of your global user instructions that records which tools you use and when the agent should use them. Ask the agent to maintain both as tools are added, removed, or changed.
 
 The exact language and package versions used by an analysis need their own records; [Chapter 6: Preserve a software environment: rig, renv, and uv](#environments) explains these.
 
@@ -36,4 +36,4 @@ Before updating software used by an analysis, ask the agent to explain the propo
 
 [^tk-install-terminal]: A terminal is a panel where you can enter commands and see their output. See [Chapter 18: Use an agent from the terminal: Claude Code](#terminal-agents).
 
-[^tk-install-toolchain]: See [Chapter 8: Apply your conventions across projects](https://iqss.github.io/dss-agentic-research/chapters/shared-conventions.html#specialist-conventions) in *Doing Research with AI Agents* for guidance on organizing these files and telling the agent when to read them.
+[^tk-install-toolchain]: See [Chapter 8: Apply your conventions across projects](https://iqss.github.io/dss-agentic-research/chapters/shared-conventions.html#specialist-conventions) in *Doing Research with AI Agents* for guidance on organizing your global user instructions and telling the agent when to consult them.

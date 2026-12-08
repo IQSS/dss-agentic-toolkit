@@ -82,7 +82,7 @@ When you approve a revision that changes the analysis, have the agent preserve t
 
 [^tk-document-bibliography]: A `.bib` file stores references in BibTeX format: plain-text entries containing details such as authors, titles, and publication dates. The agent connects citations in the manuscript to these records and applies the required citation style; see [Quarto's citation documentation](https://quarto.org/docs/authoring/citations.html).
 
-[^tk-document-toolchain]: See [Chapter 8: Apply your conventions across projects](https://iqss.github.io/dss-agentic-research/chapters/shared-conventions.html#specialist-conventions) in *Doing Research with AI Agents* for guidance on organizing these files and telling the agent when to read them.
+[^tk-document-toolchain]: See [Chapter 8: Apply your conventions across projects](https://iqss.github.io/dss-agentic-research/chapters/shared-conventions.html#specialist-conventions) in *Doing Research with AI Agents* for guidance on organizing your global user instructions and telling the agent when to consult them.
 
 [^tk-document-word-changes]: When reading a `.docx` file, `Pandoc` accepts tracked insertions and deletions and omits comments by default. Its `--track-changes=all` option retains them for inspection in the converted content; it does not guarantee that a later conversion back to `Word` preserves the original review features. See [Pandoc's tracked-change options](https://pandoc.org/MANUAL.html#option--track-changes).
 

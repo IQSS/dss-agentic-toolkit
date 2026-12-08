@@ -28,7 +28,7 @@ In the year-selection example, ask the agent to choose 2024, compare the display
 
 The agent should report what it actually checked, including any pages it could not inspect. These checks concern the website's presentation and behavior; you still assess the research choices and interpretation behind its results.
 
-![](figures/browser-research.svg){#fig-browser-research fig-alt="In the first example, a website filter selects 2024 but the plot still shows 2023. The agent fixes the source, reloads and checks that the plot follows the filter. In the second, it inspects a public portal's release selector and download, then preserves the original data, source and release information, and collector script in a collection directory. These are distinct uses of browser access."}
+![](figures/browser-research.svg){#fig-browser-research fig-alt="In the first example, a website filter selects 2024 but the plot still shows 2023. The agent fixes the source, reloads and checks that the plot follows the filter. In the second, it inspects a public portal's release selector and download, then saves the original download in data/raw/ and records the source, release, and collection script. These are distinct uses of browser access."}
 
 ## Collect data through a website
 
