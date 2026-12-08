@@ -31,6 +31,8 @@ format:
 project:
   type: dss-theme
   output-dir: _site
+  post-render:
+    - python3 -B _accessibility.py
   pre-render:
     - python3 -B scripts/build-landing-contents.py
   resources:
@@ -138,7 +140,6 @@ anchor-map:
   "headless-agents": /chapters/headless-agents.qmd
   "job-queues": /chapters/job-queues.qmd
   "local-models": /chapters/local-models.qmd
-  "open-the-project-in-a-terminal": /chapters/terminal-agents.qmd#open-the-project-in-a-terminal
   "parallel-work": /chapters/parallel-work.qmd
   "pipeline-dependencies": /chapters/pipeline-dependencies.qmd
   "project-commands": /chapters/project-commands.qmd

@@ -8,6 +8,8 @@ Suppose a results page plots population counts by region and lets readers choose
 
 ## Set up browser access and choose the account {#choose-the-browser-account}
 
+On Linux or WSL2, the Chromium startup error `No usable sandbox!` may mean the agent sandbox prevents the browser from starting. Try the in-app browser tool if one is available. Otherwise open the preview in your own browser, select 2024, and compare both the year label and the plotted values with the saved 2024 results.
+
 Ask the agent to check which browser tools it can use in the current session and configure another only if needed. [`Playwright MCP`](https://github.com/microsoft/playwright-mcp) is one option: it makes browser operations available through the Model Context Protocol (MCP), a standard way for an agent application to discover and use tools.[^tk-browser-cli] [Chapter 13: Connect to research data and services: MCP](#service-connections) explains how to choose and configure a connection.
 
 A *browser profile* is a separate set of browser settings and saved login information. For example, if you use the [`Claude in Chrome`](https://code.claude.com/docs/en/chrome) extension with your everyday profile, the agent can access sites where you’re already signed in. Where the integration supports it, have the agent use a separate profile for the task so it does not inherit your everyday signed-in accounts. If the task needs an account, identify which one and complete any personal sign-in yourself. The agent should explain the access it needs before using it.
