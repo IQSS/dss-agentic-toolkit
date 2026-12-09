@@ -261,7 +261,7 @@ Explanation and checks: [Chapter 16: Run agents from saved prompts](#prompt-head
 Explanation and checks: [Chapter 17: Run and adapt an LLM on your own hardware](#prompt-local-labeling).
 
 ::: {.prompt}
-> Set up a command that uses an LLM running on my computer to label interview excerpts. Use synthetic excerpts to check where the text goes, whether the longest expected excerpt fits, and how the script splits interviews into development and held-out test sets by participant. Keep each participant’s interviews together. Have the script save each excerpt’s identifier, original response, label, and supporting passage. Flag missing or invalid answers. Keep the human labels out of the prompt. Label only the development interviews while refining the prompt. Save disagreements locally for me to read and keep the study files and results out of this conversation.
+> Set up a command that uses an LLM running on my computer to label interview excerpts. Use synthetic excerpts to check where the text goes, whether the longest expected excerpt fits, and how the script splits interviews into development and held-out test sets by participant. Keep each participant’s interviews together. Have the script save each excerpt’s identifier, original response, label, and supporting passage. Flag missing or invalid answers. Label only the development interviews while refining the prompt. Keep human labels out of the labeling prompt. Set up a folder for interviews, responses, disagreements, and logs that you can’t read, and show me how to check that with a harmless file. Give me the tested commands to run myself from the project folder in a terminal window outside this conversation. I’ll review the saved disagreements locally.
 :::
 
 :::
@@ -272,7 +272,7 @@ Explanation and checks: [Chapter 17: Run and adapt an LLM on your own hardware](
 Explanation and checks: [Chapter 17: Run and adapt an LLM on your own hardware](#prompt-adapt-llm).
 
 ::: {.prompt}
-> Prepare commands I can run locally to test whether training helps distinguish cost from transport. Use synthetic excerpts to test training and reloading. Keep participants separate across training, development, and testing. Give me a command to compare the fixed adapter and original LLM on the same held-out excerpts and match both predictions to the human label by excerpt identifier. When the models disagree, save both predictions and the human label locally so I can see which model, if either, matched it. Keep study data out of this conversation. I can share approved counts and nonsensitive paths.
+> Prepare commands I can run locally to test whether training helps distinguish cost from transport. Use synthetic excerpts to test training and reloading. Keep participants separate across training, development, and testing. Give me a command to compare the fixed adapter and original LLM on the same held-out excerpts and match both predictions to the human label by excerpt identifier. When the models disagree, save both predictions and the human label locally so I can see which model, if either, matched it. Keep study data out of this conversation. I can share counts my study permits.
 :::
 
 :::
