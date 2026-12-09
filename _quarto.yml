@@ -127,7 +127,6 @@ anchor-map:
   "ask-the-agent-to-install-the-tool": /chapters/adding-tools.qmd#ask-the-agent-to-install-the-tool
   "browser-work": /chapters/browser-work.qmd
   "check-what-reruns": /chapters/pipeline-dependencies.qmd#check-what-reruns
-  "choose-hardware-and-a-runtime": /chapters/local-models.qmd#choose-hardware-and-a-runtime
   "choose-the-browser-account": /chapters/browser-work.qmd#choose-the-browser-account
   "choose-tools": /chapters/choose-tools.qmd
   "cloud-sync-storage": /chapters/troubleshooting.qmd#cloud-sync-storage
@@ -184,6 +183,7 @@ anchor-map:
   "restore-and-check-it": /chapters/environments.qmd#restore-and-check-it
   "review-results-and-recover-failures": /chapters/job-queues.qmd#review-results-and-recover-failures
   "run-the-pipeline-unattended-when-useful": /chapters/pipeline-dependencies.qmd#run-the-pipeline-unattended-when-useful
+  "run-the-research-task": /chapters/local-models.qmd#run-the-research-task
   "service-connections": /chapters/service-connections.qmd
   "shared-settings": /chapters/shared-settings.qmd
   "smoke-tests": /chapters/project-commands.qmd#smoke-tests

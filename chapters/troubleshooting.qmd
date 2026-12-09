@@ -2,7 +2,7 @@
 title: "Appendix D. Troubleshooting"
 ---
 
-This appendix helps identify the next step when a tool fails or behaves unexpectedly. Use the symptom table to find the relevant explanation, then ask the agent to diagnose the problem. Tell it what you expected and what happened instead, and provide any error message it cannot already see. It should inspect the command, logs (recorded execution messages), and saved outputs before changing software or starting another copy of a job.
+This appendix helps identify the next step when a tool fails or behaves unexpectedly. Use the symptom table to find the relevant explanation, then ask the agent to diagnose the problem. Tell it what you expected and what happened instead, and share any error message the project permits it to see. It should inspect the command and any logs (recorded execution messages) or saved outputs it is allowed to read before changing software or starting another copy of a job.
 
 | Symptom (links to help) | First check for the agent |
 |---|---|
@@ -15,7 +15,7 @@ This appendix helps identify the next step when a tool fails or behaves unexpect
 | [Connected records missing](#configure-and-check-the-service-connection) | Whether the connection can retrieve a known record and its attachment |
 | [Wrong browser session](#choose-the-browser-account) | The browser profile and signed-in account |
 | [Run in non-interactive mode fails](#control-what-each-run-receives) | The account, tools, inputs, and permissions supplied when that run starts |
-| [Local LLM fails](#choose-hardware-and-a-runtime) | Memory use, input length, and the original response or error |
+| [Local LLM fails](#run-the-research-task) | Check memory use and input length. Review the saved response or error locally because it may quote interview text. To get help from a hosted agent, reproduce the problem with a synthetic excerpt. |
 | [Agent-launched `R` stalls on macOS](#r-on-macos) | Whether the process is making progress and how it was launched |
 | [Cloud-synchronized files stall](#cloud-sync-storage) | Synchronization activity and the locations of files being rewritten |
 | [PDF reports “No counter 'none' defined”](#tex-table-counter) | The exact error and the document template |
