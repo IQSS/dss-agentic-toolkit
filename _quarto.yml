@@ -23,6 +23,7 @@ format:
             window.goatcounter = {no_onload: location.hostname !== "iqss.github.io"};
           </script>
           <script data-goatcounter="https://dss-agentic-toolkit.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+      - file: network-count.html
     include-after-body: prompt-controls.html
     css:
       - site.css
