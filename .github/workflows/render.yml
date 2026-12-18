@@ -28,6 +28,9 @@ jobs:
         run: quarto render
       - name: Rendered site is clean
         run: scripts/check-site.py
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Check rendered illustrations in Chrome
+        run: uv run --python 3.13 --locked --script scripts/check-illustrations.py
       - name: Configure GitHub Pages
         if: github.repository_owner == 'IQSS' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
