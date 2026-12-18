@@ -15,7 +15,9 @@ just preview    # serve the site locally
 
 The preview serves this checkout locally and does not publish it.
 
-The Python checks use the standard library. GitHub Actions runs the same source and rendered-site checks. Successful builds of `main` in the IQSS repository publish to GitHub Pages; pull requests are checked without publishing.
+The source and static HTML checks use the Python standard library. GitHub Actions runs the same source and rendered-site checks. Successful builds of `main` in the IQSS repository publish to GitHub Pages; pull requests are checked without publishing.
+
+GitHub Actions also opens every chapter and the homepage in Chrome under the published site's path, checks for missing resources in light and dark mode, and tests the interactive illustration. To repeat this after a render, install Google Chrome and uv, then run `uv run --python 3.13 --locked --script scripts/check-illustrations.py`.
 
 ## Maintain the guide
 
